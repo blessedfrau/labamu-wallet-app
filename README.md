@@ -69,9 +69,9 @@ User tap "Add Transaction"
 
 ## Penyimpanan
 
-Saat ini app menggunakan **in-memory storage** — data disimpan di dalam `List<Transaction>`.
+Saat ini app menggunakan **in-memory storage**, data disimpan di dalam `List<Transaction>`.
 
-**Konsekuensinya:** data hilang setiap kali app ditutup.
+**Konsekuensi:** data hilang setiap kali app ditutup.
 
 Ini disengaja untuk menjaga kesederhanaan di versi awal. Untuk menambah persistensi, lihat bagian Pengembangan ke Depan.
 
